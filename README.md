@@ -2,7 +2,7 @@
 
 Cloud infrastructure and solutions engineer with 4.5 years of experience designing, provisioning, and operating infrastructure, and increasingly building the applications that run on top of it.
 
-Currently at the U.S. Center for SafeSport.
+Currently at the Vercel
 
 ## About
 
